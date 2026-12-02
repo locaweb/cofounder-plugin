@@ -1,7 +1,7 @@
 {
   "name": "cofounder",
-  "version": "0.29.1",
-  "description": "Um cofundador que ajuda a desenvolver e publicar aplicações web.",
+  "version": "0.29.2",
+  "description": "Cria e publica aplicações web na Locaweb Cloud, conversando em linguagem simples.",
   "author": {
     "name": "Locaweb"
   },
@@ -11,9 +11,9 @@
   "skills": "./skills/",
   "requires_local_executor": true,
   "interface": {
-    "displayName": "cofounder",
-    "shortDescription": "Do zero ao app web publicado",
-    "longDescription": "Um cofundador movido por IA que conversa em linguagem simples, escreve o PRD com você, constrói o app, testa e publica na Locaweb Cloud. Não exige experiência com programação.",
+    "displayName": "Locaweb Cofounder",
+    "shortDescription": "Crie e publique apps web na Locaweb Cloud",
+    "longDescription": "O Locaweb Cofounder ajuda quem não programa a criar uma aplicação web e colocá-la no ar na Locaweb Cloud. Ele conversa em linguagem simples, escreve o PRD com você, prepara o computador e o repositório no GitHub, constrói o app em Go e React, roda os testes e publica na Locaweb Cloud.",
     "developerName": "Locaweb",
     "category": "Productivity",
     "capabilities": [],
